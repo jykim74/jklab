@@ -57,8 +57,8 @@ nav:
    - Q&A: https://github.com/jykim74/CryptokiMan/discussions 
 
  - License:
-   - Applying the license: pki/273-Get-a-Free-License.md 
    - Get a free license: https://jykim74.mycafe24.com/user_reg.php?lang=en
+   - Applying the license: pki/273-Get-a-Free-License.md 
 
  - Blog: blog/index.md
 
@@ -66,6 +66,10 @@ nav:
 
  - Usefull Link:
    - ASN.1 BER and DER: https://luca.ntop.org/Teaching/Appunti/asn1.html
+   - OpenSSL : https://openssl.org
+   - Qt : https://qt.io
+   - QPDF : https://qpdf.readthedocs.io/en/stable/
+   - XMLSec : https://www.aleksey.com/xmlsec/
 
 plugins:
   - search

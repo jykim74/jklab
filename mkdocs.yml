@@ -1,7 +1,7 @@
 site_name: JKLab
 site_url: https://jykim74.github.io/jklab/
 site_author: JayKim
-site_description: JKLab develops BerEditor, CertMan, and CryptokiMan for analysis of PKI technology.
+site_description: JKLab develops BERStudio, CertStudio, and CryptokiStudio for analysis of PKI technology.
 
 repo_url: https://github.com/jykim74/jklab/
 edit_uri: blob/master/docs/
@@ -37,32 +37,32 @@ nav:
    - Post-Quantum Cryptography: pki/post-quantum-cryptography-algorithms.md
    - Certificate File Extensions Explained: pki/certificate-file-extensions-pem-der-crt-cer-csr-pfx-p12.md
    - Tools: tools.md
- - BerEditor:
-   - Download: bereditor/download.md
-   - Manual: https://jykim74.github.io/bereditor_manual
-   - Release: bereditor/release.md
-   - Q&A: https://github.com/jykim74/BerEditor/discussions 
- - CertMan:
-   - Download: certman/download.md
-   - Manual: https://jykim74.github.io/certman_manual
-   - Release: certman/release.md
-   - Q&A: https://github.com/jykim74/CertMan/discussions 
- - CryptokiMan:
-   - Download: cryptokiman/download.md
-   - Manual: https://jykim74.github.io/cryptokiman_manual
-   - Release: cryptokiman/release.md
-   - Q&A: https://github.com/jykim74/CryptokiMan/discussions
+ - BERStudio:
+   - Download: berstudio/download.md
+   - Manual: https://jykim74.github.io/berstudio_man
+   - Release: berstudio/release.md
+   - Q&A: https://github.com/jykim74/BERStudio/discussions 
+ - CertStudio:
+   - Download: certstudio/download.md
+   - Manual: https://jykim74.github.io/certstudio_man
+   - Release: certstudio/release.md
+   - Q&A: https://github.com/jykim74/CertStudio/discussions 
+ - CryptokiStudio:
+   - Download: cryptokistudio/download.md
+   - Manual: https://jykim74.github.io/cryptokistudio_man
+   - Release: cryptokistudio/release.md
+   - Q&A: https://github.com/jykim74/CryptokiStudio/discussions
  - License:
    - Applying the license: pki/273-Get-a-Free-License.md
    - Get a free license: https://jykim74.mycafe24.com/user_reg.php?lang=en
  - Blog: blog/index.md
  - About me: about.md
- - Usefull Link:
-   - ASN.1 BER and DER: https://luca.ntop.org/Teaching/Appunti/asn1.html
-   - OpenSSL : https://openssl.org
-   - Qt : https://qt.io
-   - QPDF : https://qpdf.readthedocs.io/en/stable/
-   - XMLSec : https://www.aleksey.com/xmlsec/
+# - Usefull Link:
+#   - ASN.1 BER and DER: https://luca.ntop.org/Teaching/Appunti/asn1.html
+#   - OpenSSL : https://openssl.org
+#   - Qt : https://qt.io
+#   - QPDF : https://qpdf.readthedocs.io/en/stable/
+#   - XMLSec : https://www.aleksey.com/xmlsec/
 
 plugins:
   - search

@@ -20,17 +20,17 @@ Given the vast array of standards and technologies involved in the field of PKI,
 
 If you have any questions regarding my areas of expertise or require assistance, please feel free to reach out.
 
-- 🌱 [The BerEditor](https://jykim74.github.io/wiki/bereditor/download/) is an auxiliary tool for PKI technology analysis.
-- 💞️ [The CertMan](https://jykim74.github.io/wiki/certman/download/) is a tool for managing X.509 Certificate and CRL.
-- ✨ [The CryptokiMan](https://jykim74.github.io/wiki/cryptokiman/download/) is a tool for managing HSM device with cryptoki library.
+- 🌱 [The BERStudio](https://jykim74.github.io/wiki/berstudio/download/) is an auxiliary tool for PKI technology analysis.
+- 💞️ [The CertStudio](https://jykim74.github.io/wiki/certstudio/download/) is a tool for managing X.509 Certificate and CRL.
+- ✨ [The CryptokiStudio](https://jykim74.github.io/wiki/cryptokistudio/download/) is a tool for managing HSM device with cryptoki library.
 - My korea blog is [https://jykim74.tistory.com](https://jykim74.tistory.com)
 
 
 - You can download the programs in below icon.
 
-<a href="/wiki/bereditor/download/" target="_blank"><img src="https://img.shields.io/badge/BerEditor-006600?style=for-the-badge&logo=Qt&logoColor=white"></a>
-<a href="/wiki/certman/download/" target="_blank"><img src="https://img.shields.io/badge/CertMan-0094F5?style=for-the-badge&logo=Qt&logoColor=white"></a>
-<a href="/wiki/cryptokiman/download/" target="_blank"><img src="https://img.shields.io/badge/CryptokiMan-512BD4?style=for-the-badge&logo=Qt&logoColor=white"></a>
+<a href="/wiki/berstudio/download/" target="_blank"><img src="https://img.shields.io/badge/BERStudio-006600?style=for-the-badge&logo=Qt&logoColor=white"></a>
+<a href="/wiki/certstudio/download/" target="_blank"><img src="https://img.shields.io/badge/CertStudio-0094F5?style=for-the-badge&logo=Qt&logoColor=white"></a>
+<a href="/wiki/cryptokistudio/download/" target="_blank"><img src="https://img.shields.io/badge/CryptokiStudio-512BD4?style=for-the-badge&logo=Qt&logoColor=white"></a>
 
 # Contact
 

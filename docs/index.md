@@ -1,6 +1,6 @@
 ---
 title: "PKI and Cryptography Tools"
-description: "Explore JKLab’s PKI software and guides, including BerEditor, CertMan, CryptokiMan, digital certificates, and public key infrastructure."
+description: "Explore JKLab’s PKI software and guides, including BERStudio, CertStudio, CryptokiStudio, digital certificates, and public key infrastructure."
 ---
 
 # JKLab
@@ -34,7 +34,7 @@ By bridging specialized technology with practical tools, JKLab supports the deve
       <div class="card-body">
         <h3 class="card-title">BerEditor</h3>
         <p class="card-text">
-<a href="bereditor/download/"><img src="images/bereditor.png" width="18"> BerEditor</a> is an integrated GUI tool designed to support developers working with PKI and cryptographic technologies. It facilitates the development of security protocols and troubleshooting by analyzing and validating ASN.1 encoded data, digital certificates, digital signatures, and various other PKI-related data.
+<a href="berstudio/download/"><img src="images/berstudio.png" width="18"> BERStudio</a> is an integrated GUI tool designed to support developers working with PKI and cryptographic technologies. It facilitates the development of security protocols and troubleshooting by analyzing and validating ASN.1 encoded data, digital certificates, digital signatures, and various other PKI-related data.
         </p>
       </div>
     </div>
@@ -45,9 +45,9 @@ By bridging specialized technology with practical tools, JKLab supports the deve
   <div class="col-sm-6">
     <div class="card">
       <div class="card-body">
-        <h3 class="card-title">CertMan</h3>
+        <h3 class="card-title">CertStudio</h3>
         <p class="card-text">
-<a href="certman/download/"><img src="images/certman.png" width="18"> CertMan</a> is a certificate management tool that supports the management and verification of digital certificates and Public Key Infrastructure (PKI). It enables users to examine certificate issuance details, validity periods, public keys, extension fields, and certificate chains, while facilitating the efficient execution of technical tasks related to certificate management.
+<a href="certstudio/download/"><img src="images/certstudio.png" width="18"> CertStudio</a> is a certificate management tool that supports the management and verification of digital certificates and Public Key Infrastructure (PKI). It enables users to examine certificate issuance details, validity periods, public keys, extension fields, and certificate chains, while facilitating the efficient execution of technical tasks related to certificate management.
         </p>
       </div>
     </div>
@@ -55,9 +55,9 @@ By bridging specialized technology with practical tools, JKLab supports the deve
   <div class="col-sm-6">
     <div class="card">
       <div class="card-body">
-        <h3 class="card-title">CryptokiMan</h3>
+        <h3 class="card-title">CryptokiStudio</h3>
         <p class="card-text">
-<a href="cryptokiman/download/"><img src="images/cryptokiman.png" width="18"> CryptokiMan</a> is a tool designed to support the management and development of cryptographic devices and tokens based on the PKCS#11 standard. It interfaces with Hardware Security Modules (HSMs), smart cards, and PKCS#11-compliant cryptographic modules, enabling users to verify and test cryptographic objects, key pairs, cryptographic operations, and digital signature functions.
+<a href="cryptokistudio/download/"><img src="images/cryptokistudio.png" width="18"> CryptokiStudio</a> is a tool designed to support the management and development of cryptographic devices and tokens based on the PKCS#11 standard. It interfaces with Hardware Security Modules (HSMs), smart cards, and PKCS#11-compliant cryptographic modules, enabling users to verify and test cryptographic objects, key pairs, cryptographic operations, and digital signature functions.
         </p>
       </div>
     </div>

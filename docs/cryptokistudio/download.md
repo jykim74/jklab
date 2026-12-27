@@ -24,4 +24,4 @@ CryptokiStudio was tested with the [SoftHSM library](https://www.opendnssec.org/
 
 ## Screenshot
 
-![CryptokiStudio screenshot](https://jykim74.github.io/berstudio_man/images/mainwindow.png)
+![CryptokiStudio screenshot](https://jykim74.github.io/cryptokistudio_man/images/mainwindow.png)

@@ -22,4 +22,4 @@ Choose the installer for your operating system:
 
 ## Screenshot
 
-![CertStudio for Windows](https://user-images.githubusercontent.com/23622335/231696165-fe011640-a552-4a33-a483-43d4ec50afa4.png)
+![CertStudio for Windows](https://jykim74.github.io/certstudio_man/images/mainwindow.png)

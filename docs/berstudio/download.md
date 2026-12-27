@@ -20,4 +20,4 @@ Learn more about [ASN.1 BER and DER encoding rules](../pki/asn1-ber-vs-der.md).
 
 ## Screenshot
 
-![BERStudio application screenshot](https://user-images.githubusercontent.com/23622335/231694027-2c105393-a052-4008-a5d9-082437ce1744.png)
+![BERStudio application screenshot](https://jykim74.github.io/berstudio_man/images/mainwindow.png)

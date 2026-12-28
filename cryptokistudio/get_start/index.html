@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Get started with CryptokiMan: load a PKCS #11 module, inspect tokens, open a session, log in, and manage objects.">
+        <meta name="description" content="Get started with CryptokiStudio: load a PKCS #11 module, inspect tokens, open a session, log in, and manage objects.">
       
       
         <meta name="author" content="JayKim">
@@ -101,7 +101,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#cryptokiman-basic-usage" class="md-skip">
+        <a href="#cryptokistudio-basic-usage" class="md-skip">
           Skip to content
         </a>
       
@@ -2339,8 +2339,8 @@
   
 
 
-<h1 id="cryptokiman-basic-usage">CryptokiMan Basic Usage</h1>
-<p>CryptokiMan is a graphical utility for working with PKCS #11 (Cryptoki) modules. It can inspect a module, its slots and tokens, and—subject to the token's capabilities and your license—manage sessions and objects or run cryptographic operations.</p>
+<h1 id="cryptokistudio-basic-usage">CryptokiStudio Basic Usage</h1>
+<p>CryptokiStudio is a graphical utility for working with PKCS #11 (Cryptoki) modules. It can inspect a module, its slots and tokens, and—subject to the token's capabilities and your license—manage sessions and objects or run cryptographic operations.</p>
 <h2 id="before-you-start">Before you start</h2>
 <ol>
 <li>Install the vendor's PKCS #11 module and any required device drivers.</li>
@@ -2349,11 +2349,11 @@
 <li>Have the appropriate User PIN or Security Officer (SO) PIN available if the operation requires authentication.</li>
 </ol>
 <blockquote>
-<p>CryptokiMan communicates with the device through the PKCS #11 library you load. Available mechanisms, operations, and object permissions are determined by that module and token.</p>
+<p>CryptokiStudio communicates with the device through the PKCS #11 library you load. Available mechanisms, operations, and object permissions are determined by that module and token.</p>
 </blockquote>
 <h2 id="load-a-pkcs-11-module">Load a PKCS #11 module</h2>
 <ol>
-<li>Start CryptokiMan.</li>
+<li>Start CryptokiStudio.</li>
 <li>Select <strong>File &gt; Open...</strong> and choose the PKCS #11 library file. You can also drag the library file into the main window.</li>
 <li>Wait for the module to initialize. The navigation tree should show the library and its slots.</li>
 <li>Select a slot or token to inspect its information and supported mechanisms in the details and information areas.</li>
@@ -2374,7 +2374,7 @@
 <p>After opening a session, browse the object categories in the navigation tree. Select an object or row to view its available information. Double-click or right-click an object to see the actions supported for it, such as viewing details or managing attributes.</p>
 <p>Object visibility and editable attributes depend on the token's policy. Sensitive key values may not be readable or exportable, even when the object itself is listed.</p>
 <h2 id="run-an-operation">Run an operation</h2>
-<p>CryptokiMan provides dialogs for supported operations such as random data generation, digesting, signing and verification, and encryption and decryption. A typical operation is:</p>
+<p>CryptokiStudio provides dialogs for supported operations such as random data generation, digesting, signing and verification, and encryption and decryption. A typical operation is:</p>
 <ol>
 <li>Open the relevant command from the <strong>Cryptography</strong> menu or toolbar.</li>
 <li>Select a mechanism supported by the module.</li>
@@ -2394,16 +2394,16 @@
 <li><strong>Initialize Token</strong> replaces the token's initialization state and can erase existing token data. Use it only when you intend to initialize that token.</li>
 <li>PIN initialization and changes affect access to the token. Follow the device vendor's recovery and PIN policies.</li>
 <li>A read/write session permits changes only when the token and the authenticated role allow them.</li>
-<li>Some CryptokiMan features require a valid license. A license does not add mechanisms or permissions that the module or token does not support.</li>
+<li>Some CryptokiStudio features require a valid license. A license does not add mechanisms or permissions that the module or token does not support.</li>
 </ul>
 <h2 id="try-with-softhsm">Try with SoftHSM</h2>
-<p>SoftHSM is a software implementation of a PKCS #11 token and can be used for development and testing. Configure SoftHSM and initialize a test token using its own documentation and utilities, then load the SoftHSM library in CryptokiMan and follow the steps above. Keep test tokens separate from production credentials and data.</p>
+<p>SoftHSM is a software implementation of a PKCS #11 token and can be used for development and testing. Configure SoftHSM and initialize a test token using its own documentation and utilities, then load the SoftHSM library in CryptokiStudio and follow the steps above. Keep test tokens separate from production credentials and data.</p>
 <h2 id="related-documentation">Related documentation</h2>
 <ul>
-<li><a href="index.md">CryptokiMan overview</a></li>
+<li><a href="index.md">CryptokiStudio overview</a></li>
 <li><a href="../license_features/">Features by license status</a></li>
-<li><a href="https://jykim74.tistory.com/category/Manual/CryptokiMan">CryptokiMan manual articles</a></li>
-<li><a href="https://jykim74.tistory.com/38">Original CryptokiMan introduction</a></li>
+<li><a href="https://jykim74.tistory.com/category/Manual/CryptokiStudio">CryptokiStudio manual articles</a></li>
+<li><a href="https://jykim74.tistory.com/38">Original CryptokiStudio introduction</a></li>
 <li><a href="https://jykim74.tistory.com/140">SoftHSM usage on Windows and Linux</a></li>
 </ul>
 

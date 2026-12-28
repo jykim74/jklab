@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Install CryptokiMan on Linux from the ZIP package, extract the files, and start the PKCS #11 management tool from a terminal.">
+        <meta name="description" content="Install CryptokiStudio on Linux from the ZIP package, extract the files, and start the PKCS #11 management tool from a terminal.">
       
       
         <meta name="author" content="JayKim">
@@ -29,7 +29,7 @@
     
     
       
-        <title>Install CryptokiMan on Linux - JKLab</title>
+        <title>Install CryptokiStudio on Linux - JKLab</title>
       
     
     
@@ -101,7 +101,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#cryptokiman-installation-on-linux" class="md-skip">
+        <a href="#cryptokistudio-installation-on-linux" class="md-skip">
           Skip to content
         </a>
       
@@ -135,7 +135,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Install CryptokiMan on Linux
+              Install CryptokiStudio on Linux
             
           </span>
         </div>
@@ -1886,10 +1886,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#start-cryptokiman" class="md-nav__link">
+  <a href="#start-cryptokistudio" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Start CryptokiMan
+        Start CryptokiStudio
       
     </span>
   </a>
@@ -2168,10 +2168,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#start-cryptokiman" class="md-nav__link">
+  <a href="#start-cryptokistudio" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Start CryptokiMan
+        Start CryptokiStudio
       
     </span>
   </a>
@@ -2209,21 +2209,21 @@
   
 
 
-<h1 id="cryptokiman-installation-on-linux">CryptokiMan Installation on Linux</h1>
-<p>These steps follow the Linux installation screenshot and use the CryptokiMan 2.3.2 ZIP package.</p>
+<h1 id="cryptokistudio-installation-on-linux">CryptokiStudio Installation on Linux</h1>
+<p>These steps follow the Linux installation screenshot and use the CryptokiStudio 2.3.2 ZIP package.</p>
 <p><img alt="Linux installation terminal" src="more_images/install_linux.png" /></p>
-<p><em>Extract the archive and start CryptokiMan from a terminal.</em></p>
+<p><em>Extract the archive and start CryptokiStudio from a terminal.</em></p>
 <h2 id="download-and-extract">Download and extract</h2>
-<p>Download the <a href="https://jykim74.github.io/zip/CryptokiManV232.zip">CryptokiMan 2.3.2 Linux package</a> and open a terminal in the directory containing the downloaded ZIP file. Then run:</p>
-<pre><code class="language-bash">unzip -q CryptokiManV232.zip
-cd CryptokiManV232
+<p>Download the <a href="https://jykim74.github.io/zip/CryptokiStudioV232.zip">CryptokiStudio 2.3.2 Linux package</a> and open a terminal in the directory containing the downloaded ZIP file. Then run:</p>
+<pre><code class="language-bash">unzip -q CryptokiStudioV232.zip
+cd CryptokiStudioV232
 </code></pre>
-<p>Check that the extracted directory contains <code>CryptokiMan.sh</code>:</p>
+<p>Check that the extracted directory contains <code>CryptokiStudio.sh</code>:</p>
 <pre><code class="language-bash">ls
 </code></pre>
-<h2 id="start-cryptokiman">Start CryptokiMan</h2>
+<h2 id="start-cryptokistudio">Start CryptokiStudio</h2>
 <p>Run the launcher from the extracted directory:</p>
-<pre><code class="language-bash">./CryptokiMan.sh
+<pre><code class="language-bash">./CryptokiStudio.sh
 </code></pre>
 <p>The first launch may display certificate information and ask for input. The screenshot shows these values:</p>
 <ul>
@@ -2234,11 +2234,11 @@ cd CryptokiManV232
 <h2 id="troubleshooting">Troubleshooting</h2>
 <ul>
 <li>If <code>unzip</code> cannot find the archive, change to the directory where the ZIP file was downloaded or use its full path.</li>
-<li>If <code>./CryptokiMan.sh</code> reports “Permission denied,” make the launcher executable and try again:</li>
+<li>If <code>./CryptokiStudio.sh</code> reports “Permission denied,” make the launcher executable and try again:</li>
 </ul>
 <p><code>bash
-  chmod +x CryptokiMan.sh
-  ./CryptokiMan.sh</code></p>
+  chmod +x CryptokiStudio.sh
+  ./CryptokiStudio.sh</code></p>
 <ul>
 <li>If startup reports a missing library, install the required runtime package for your Linux distribution and architecture, then run the launcher again.</li>
 </ul>

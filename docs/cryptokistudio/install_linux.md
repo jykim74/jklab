@@ -1,37 +1,37 @@
 ---
-title: "Install CryptokiMan on Linux"
-description: "Install CryptokiMan on Linux from the ZIP package, extract the files, and start the PKCS #11 management tool from a terminal."
+title: "Install CryptokiStudio on Linux"
+description: "Install CryptokiStudio on Linux from the ZIP package, extract the files, and start the PKCS #11 management tool from a terminal."
 ---
 
-# CryptokiMan Installation on Linux
+# CryptokiStudio Installation on Linux
 
-These steps follow the Linux installation screenshot and use the CryptokiMan 2.3.2 ZIP package.
+These steps follow the Linux installation screenshot and use the CryptokiStudio 2.3.2 ZIP package.
 
 ![Linux installation terminal](more_images/install_linux.png)
 
-*Extract the archive and start CryptokiMan from a terminal.*
+*Extract the archive and start CryptokiStudio from a terminal.*
 
 ## Download and extract
 
-Download the [CryptokiMan 2.3.2 Linux package](https://jykim74.github.io/zip/CryptokiManV232.zip) and open a terminal in the directory containing the downloaded ZIP file. Then run:
+Download the [CryptokiStudio 2.3.2 Linux package](https://jykim74.github.io/zip/CryptokiStudioV232.zip) and open a terminal in the directory containing the downloaded ZIP file. Then run:
 
 ```bash
-unzip -q CryptokiManV232.zip
-cd CryptokiManV232
+unzip -q CryptokiStudioV232.zip
+cd CryptokiStudioV232
 ```
 
-Check that the extracted directory contains `CryptokiMan.sh`:
+Check that the extracted directory contains `CryptokiStudio.sh`:
 
 ```bash
 ls
 ```
 
-## Start CryptokiMan
+## Start CryptokiStudio
 
 Run the launcher from the extracted directory:
 
 ```bash
-./CryptokiMan.sh
+./CryptokiStudio.sh
 ```
 
 The first launch may display certificate information and ask for input. The screenshot shows these values:
@@ -44,11 +44,11 @@ Review the prompt and certificate details before responding. Follow the exact in
 ## Troubleshooting
 
 - If `unzip` cannot find the archive, change to the directory where the ZIP file was downloaded or use its full path.
-- If `./CryptokiMan.sh` reports “Permission denied,” make the launcher executable and try again:
+- If `./CryptokiStudio.sh` reports “Permission denied,” make the launcher executable and try again:
 
   ```bash
-  chmod +x CryptokiMan.sh
-  ./CryptokiMan.sh
+  chmod +x CryptokiStudio.sh
+  ./CryptokiStudio.sh
   ```
 
 - If startup reports a missing library, install the required runtime package for your Linux distribution and architecture, then run the launcher again.

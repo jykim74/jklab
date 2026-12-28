@@ -1,11 +1,11 @@
 ---
-title: "BerEditor Features by License Status"
-description: "Compare licensed and unlicensed BerEditor features, including BER editing, cryptographic tools, and KMIP TTLV functionality."
+title: "BERStudio Features by License Status"
+description: "Compare licensed and unlicensed BERStudio features, including BER editing, cryptographic tools, and KMIP TTLV functionality."
 ---
 
-# BerEditor Features by License Status
+# BERStudio Features by License Status
 
-This page summarizes the feature differences between the unlicensed and licensed versions of BerEditor. It reflects the application menus and license checks in the source code; available actions can also vary by build and platform.
+This page summarizes the feature differences between the unlicensed and licensed versions of BERStudio. It reflects the application menus and license checks in the source code; available actions can also vary by build and platform.
 
 ## Feature comparison
 
@@ -27,14 +27,14 @@ This page summarizes the feature differences between the unlicensed and licensed
 | Application status | Identified as unlicensed in the window title and About dialog. | Identified as a licensed version in the license information. |
 | License management | Can open License Information and request a license. | Can review, import, update, or renew a license. |
 | Free license | The application includes a free-license request flow; eligibility and request details are provided in the app. | Available according to the terms shown in the app. |
-| Applying a change | A newly issued or imported license may require a restart. | Restart BerEditor when prompted to apply a changed license. |
+| Applying a change | A newly issued or imported license may require a restart. | Restart BERStudio when prompted to apply a changed license. |
 | Settings | Some advanced settings are disabled. | License-gated settings are enabled, including hash defaults, file-read size, certificate path, key-pair support, and related certificate options. |
 
 Core file and navigation actions remain available in the unlicensed interface. Feature availability can also vary by build and platform.
 
 ## License status and activation
 
-BerEditor labels the unlicensed application in its window title and About dialog. You can review license status and request, import, update, or renew a license from the License Information interface. The application includes a free-license request flow; check the current in-app instructions for eligibility and request details. Restart BerEditor when prompted to apply a changed license.
+BERStudio labels the unlicensed application in its window title and About dialog. You can review license status and request, import, update, or renew a license from the License Information interface. The application includes a free-license request flow; check the current in-app instructions for eligibility and request details. Restart BERStudio when prompted to apply a changed license.
 
 ## Notes
 

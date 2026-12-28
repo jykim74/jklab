@@ -1,11 +1,11 @@
 ---
-title: "CertMan License Features and Comparison"
-description: "Compare licensed and unlicensed CertMan features, including key algorithms, certificate workflows, LDAP publishing, and PKI services."
+title: "CertStudio License Features and Comparison"
+description: "Compare licensed and unlicensed CertStudio features, including key algorithms, certificate workflows, LDAP publishing, and PKI services."
 ---
 
-# CertMan Features by License Status
+# CertStudio Features by License Status
 
-CertMan can run with a valid license or as an unlicensed version. This page summarizes the feature differences enforced by the application. Availability can also depend on the product edition, build options, and runtime configuration.
+CertStudio can run with a valid license or as an unlicensed version. This page summarizes the feature differences enforced by the application. Availability can also depend on the product edition, build options, and runtime configuration.
 
 ## Feature comparison
 
@@ -22,11 +22,11 @@ CertMan can run with a valid license or as an unlicensed version. This page summ
 
 ## Notes
 
-- “Valid license” means a license accepted by the running CertMan installation. An expired, invalid, or mismatched license is treated as unlicensed.
+- “Valid license” means a license accepted by the running CertStudio installation. An expired, invalid, or mismatched license is treated as unlicensed.
 - Other edition and build differences still apply. For example, some service integrations and algorithms depend on product edition, compiled features, and available cryptographic providers.
 - Unlicensed count limits are enforced by the application. This document does not state fixed numbers because limits can vary between builds and artifact categories.
 - The application title identifies the unlicensed version. The **Help > License Information** dialog displays license status and provides available license actions.
 
 ## Getting a license
 
-A free trial license may be requested through the [CertMan license registration page](https://jykim7.mycafe24.com/user_reg.php). See **Help > License Information** in the application to request, import, or review a license.
+A free trial license may be requested through the [CertStudio license registration page](https://jykim7.mycafe24.com/user_reg.php). See **Help > License Information** in the application to request, import, or review a license.

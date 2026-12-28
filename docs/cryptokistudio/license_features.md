@@ -1,11 +1,11 @@
 ---
 title: "License Features and Availability"
-description: "Compare CryptokiMan features available with and without a valid license, including PKCS #11 sessions, object management, and cryptographic operations."
+description: "Compare CryptokiStudio features available with and without a valid license, including PKCS #11 sessions, object management, and cryptographic operations."
 ---
 
-# CryptokiMan Features by License Status
+# CryptokiStudio Features by License Status
 
-CryptokiMan checks for a valid license at startup. The comparison below describes the application controls in the current source. Actual operations also depend on the loaded PKCS #11 module, token capabilities, and token permissions.
+CryptokiStudio checks for a valid license at startup. The comparison below describes the application controls in the current source. Actual operations also depend on the loaded PKCS #11 module, token capabilities, and token permissions.
 
 ## Feature comparison
 
@@ -25,11 +25,11 @@ CryptokiMan checks for a valid license at startup. The comparison below describe
 | HSM management and CAVP tools | Available | Unavailable |
 | View application logs | Available | Unavailable |
 
-Without a valid license, CryptokiMan remains useful for loading a module, inspecting available token and object information, and managing sessions. License-restricted controls are disabled in the interface. Some operation dialogs also restrict input modes or algorithms; the exact behavior depends on the operation.
+Without a valid license, CryptokiStudio remains useful for loading a module, inspecting available token and object information, and managing sessions. License-restricted controls are disabled in the interface. Some operation dialogs also restrict input modes or algorithms; the exact behavior depends on the operation.
 
 ## Getting a license
 
-The application includes a license information dialog for requesting or importing a license. The project guide also provides a [free trial license request](https://jykim7.mycafe24.com/user_reg.php). Restart CryptokiMan after changing the license to apply it.
+The application includes a license information dialog for requesting or importing a license. The project guide also provides a [free trial license request](https://jykim7.mycafe24.com/user_reg.php). Restart CryptokiStudio after changing the license to apply it.
 
 ## Notes
 

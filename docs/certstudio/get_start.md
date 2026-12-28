@@ -1,17 +1,17 @@
 ---
-title: "Getting Started with CertMan"
-description: "Learn the basic CertMan workflow for creating a database and managing key pairs, certificate signing requests, certificates, and CRLs."
+title: "Getting Started with CertStudio"
+description: "Learn the basic CertStudio workflow for creating a database and managing key pairs, certificate signing requests, certificates, and CRLs."
 ---
 
-# CertMan: Basic Usage
+# CertStudio: Basic Usage
 
-CertMan is a desktop application for creating and managing X.509 certificates, certificate signing requests (CSRs), certificate revocation lists (CRLs), and key pairs. Certificate and CRL profiles let you create test data with different settings and exercise common PKI workflows. It is especially useful for PKI development and testing.
+CertStudio is a desktop application for creating and managing X.509 certificates, certificate signing requests (CSRs), certificate revocation lists (CRLs), and key pairs. Certificate and CRL profiles let you create test data with different settings and exercise common PKI workflows. It is especially useful for PKI development and testing.
 
-For the original overview and examples, see the [CertMan introduction](https://jykim74.tistory.com/100) and the [CertMan manual articles](https://jykim74.tistory.com/category/Manual/CertMan).
+For the original overview and examples, see the [CertStudio introduction](https://jykim74.tistory.com/100) and the [CertStudio manual articles](https://jykim74.tistory.com/category/Manual/CertStudio).
 
 ## 1. Getting started
 
-1. Install and launch the package for your operating system. Package links and version details are listed in the [CertMan update history](https://jykim74.github.io/software/2024/03/08/CertManUpdate.html).
+1. Install and launch the package for your operating system. Package links and version details are listed in the [CertStudio update history](https://jykim74.github.io/software/2024/03/08/CertStudioUpdate.html).
 2. Select **File > New** to create a database, or **File > Open** to open an existing database.
 3. When creating a database, choose a location and set its password. Store the password safely; losing it may prevent you from accessing the database.
 4. Check **Help > License Information** to see the current license and available features. Some functions and algorithms depend on the license.
@@ -38,7 +38,7 @@ Use the **Tools** menu or right-click the relevant tree item to create, view, or
 3. Generate the pair and confirm that it appears in the key list.
 4. If needed, select the pair and export its public or private key. Export private keys in an encrypted format and store them in a restricted location.
 
-Available algorithms vary by CertMan version and license. For RSA, ECDSA, and SM2 examples, see [Creating asymmetric key pairs](https://jykim74.tistory.com/180).
+Available algorithms vary by CertStudio version and license. For RSA, ECDSA, and SM2 examples, see [Creating asymmetric key pairs](https://jykim74.tistory.com/180).
 
 ## 4. Create a CSR
 
@@ -94,7 +94,7 @@ Use a separate test database and test keys rather than production keys while lea
 
 ## References
 
-- [CertMan introduction](https://jykim74.tistory.com/100)
-- [CertMan key-pair example](https://jykim74.tistory.com/180)
-- [CertMan downloads and update history](https://jykim74.github.io/software/2024/03/08/CertManUpdate.html)
-- [CertMan questions and bug reports](https://github.com/jykim74/CertMan/discussions)
+- [CertStudio introduction](https://jykim74.tistory.com/100)
+- [CertStudio key-pair example](https://jykim74.tistory.com/180)
+- [CertStudio downloads and update history](https://jykim74.github.io/software/2024/03/08/CertStudioUpdate.html)
+- [CertStudio questions and bug reports](https://github.com/jykim74/CertStudio/discussions)

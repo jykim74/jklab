@@ -28,7 +28,7 @@ Choose **File > Open**, then select a BER or DER binary file. PEM-encoded files 
 
 Choose **Tool > Decode BER** and enter the data as hexadecimal or Base64 text. The example below shows the decoder dialog with hexadecimal input.
 
-![Decode BER dialog](https://jykim74.github.io/berstudio_man/images/decode_data_dlg.png)
+![Decode BER dialog](https://jykim74.github.io/berstudio_man/images/decode_dlg.png)
 
 ### Drag and drop a file
 

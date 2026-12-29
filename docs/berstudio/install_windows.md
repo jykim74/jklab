@@ -5,7 +5,7 @@ description: "Install BERStudio on Windows with the setup wizard and learn how t
 
 # Install BERStudio on Windows
 
-The Windows installer uses a setup wizard. The screenshots below show the installation flow for BERStudio 2.9.6.
+The Windows installer uses a setup wizard. The screenshots below show the installation flow for BERStudio
 
 ## Install BERStudio
 

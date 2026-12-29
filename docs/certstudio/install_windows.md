@@ -5,7 +5,7 @@ description: "Install CertStudio on Windows with the 64-bit MSI installer and fo
 
 # CertStudio Windows Installation Guide
 
-This guide explains how to install CertStudio using the Windows 64-bit installer. The screenshots below show the CertStudio 2.3.4 Setup Wizard.
+This guide explains how to install CertStudio using the Windows 64-bit installer. The screenshots below show the CertStudio Setup Wizard.
 
 > **Version note:** The version and filename shown here are examples. Installer filenames, screens, installation paths, and options may change between releases. Check the [download and update history](https://jykim74.github.io/software/2024/03/08/CertStudioUpdate.html) for the version you are installing.
 

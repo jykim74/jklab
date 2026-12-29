@@ -5,7 +5,7 @@ description: "Install CryptokiStudio on Windows using the setup wizard, choose a
 
 # CryptokiStudio Installation on Windows
 
-This guide follows the CryptokiStudio 2.3.2 Windows Setup Wizard shown in the screenshots. Before starting, download and locate the CryptokiStudio Windows installer (`.exe`).
+This guide follows the CryptokiStudio Windows Setup Wizard shown in the screenshots. Before starting, download and locate the CryptokiStudio Windows installer (`.exe`).
 
 ## 1. Start the Setup Wizard
 
@@ -13,7 +13,7 @@ Double-click the downloaded installer. When the welcome page appears, select **N
 
 ![CryptokiStudio Setup Wizard welcome screen](https://jykim74.github.io/cryptokistudio_man/more_images/install_win_1.png)
 
-*The welcome page starts the CryptokiStudio 2.3.2 installation wizard.*
+*The welcome page starts the CryptokiStudio installation wizard.*
 
 ## 2. Choose the destination folder
 

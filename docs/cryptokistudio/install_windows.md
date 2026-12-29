@@ -11,7 +11,7 @@ This guide follows the CryptokiStudio 2.3.2 Windows Setup Wizard shown in the sc
 
 Double-click the downloaded installer. When the welcome page appears, select **Next** to continue.
 
-![CryptokiStudio Setup Wizard welcome screen](more_images/install_win_1.png)
+![CryptokiStudio Setup Wizard welcome screen](https://jykim74.github.io/cryptokistudio_man/more_images/install_win_1.png)
 
 *The welcome page starts the CryptokiStudio 2.3.2 installation wizard.*
 
@@ -19,7 +19,7 @@ Double-click the downloaded installer. When the welcome page appears, select **N
 
 The wizard displays its default installation folder. Keep it, or select **Change...** to choose another folder. Select **Next** when the destination is ready.
 
-![Choose the installation destination folder](more_images/install_win_2.png)
+![Choose the installation destination folder](https://jykim74.github.io/cryptokistudio_man/more_images/install_win_2.png)
 
 *Choose where the application files will be installed.*
 
@@ -27,7 +27,7 @@ The wizard displays its default installation folder. Keep it, or select **Change
 
 Review the installation settings. Select **Back** if you need to change the destination. Select **Install** to begin copying the program files. If Windows displays a User Account Control prompt, review it and allow the installer to continue if appropriate.
 
-![Ready to install CryptokiStudio](more_images/install_win_3.png)
+![Ready to install CryptokiStudio](https://jykim74.github.io/cryptokistudio_man/more_images/install_win_3.png)
 
 *The wizard is ready to install CryptokiStudio 2.3.2.*
 
@@ -41,7 +41,7 @@ Allow the Setup Wizard to complete the installation. Keep the wizard open while 
 
 When the completion page appears, select **Finish** to close the Setup Wizard.
 
-![CryptokiStudio installation in progress](more_images/install_win_4.png)
+![CryptokiStudio installation in progress](https://jykim74.github.io/cryptokistudio_man/more_images/install_win_4.png)
 
 
 *The completion page confirms that the Setup Wizard has finished.*

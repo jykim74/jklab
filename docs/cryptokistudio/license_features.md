@@ -9,7 +9,7 @@ CryptokiStudio checks for a valid license at startup. The comparison below descr
 
 ## Feature comparison
 
-| Feature | Valid license | No valid license |
+| Feature | Pro version | Lite version |
 |---|---|---|
 | Load a PKCS #11 module; view slots, tokens, sessions, and object information | Available | Available |
 | Open and close sessions; log in and log out | Available | Available |

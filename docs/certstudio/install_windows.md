@@ -15,19 +15,19 @@ This guide explains how to install CertStudio using the Windows 64-bit installer
 
 Double-click the downloaded MSI file to start the Setup Wizard. Confirm the product name and version on the welcome screen, then click **Next**.
 
-![CertStudio Setup Wizard welcome screen](more_images/install_win_1.png)
+![CertStudio Setup Wizard welcome screen](https://jykim74.github.io/certstudio_man/more_images/install_win_1.png)
 
 ## 2. Choose the installation folder
 
 Review the destination folder. Click **Next** to use the default location. To install to a different location, click **Change...**, choose a folder, and then click **Next**.
 
-![Choose the installation folder](more_images/install_win_2.png)
+![Choose the installation folder](https://jykim74.github.io/certstudio_man/more_images/install_win_2.png)
 
 ## 3. Start installation
 
 Review the installation settings and click **Install** to begin. Click **Back** if you need to change an earlier setting.
 
-![Ready to install confirmation](more_images/install_win_3.png)
+![Ready to install confirmation](https://jykim74.github.io/certstudio_man/more_images/install_win_3.png)
 
 If Windows User Account Control (UAC) appears, review the installer prompt and approve it to continue. Administrator approval may be required.
 
@@ -39,7 +39,7 @@ Wait while the Setup Wizard installs CertStudio. Do not close the wizard during 
 
 When the completion screen appears, click **Finish** to close the Setup Wizard.
 
-![CertStudio installation in progress](more_images/install_win_4.png)
+![CertStudio installation in progress](https://jykim74.github.io/certstudio_man/more_images/install_win_4.png)
 
 Find **CertStudio** in the Start menu and launch it. On first launch, select **File > New** to create a database or **File > Open** to open an existing one. See the [CertStudio Basic Usage Guide](get_start.md) for common workflows.
 

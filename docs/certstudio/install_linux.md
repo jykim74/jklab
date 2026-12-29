@@ -15,7 +15,7 @@ This guide explains how to extract the Linux ZIP package and start CertStudio wi
 
 Open a terminal in the directory where the package was downloaded. The commands below assume the ZIP file is in the current directory.
 
-![Checking and extracting the Linux installation package](more_images/install_linux.png)
+![Checking and extracting the Linux installation package](https://jykim74.github.io/certstudio_man/more_images/install_linux.png)
 
 ## 2. Extract the package
 

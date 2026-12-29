@@ -22,13 +22,13 @@ BERStudio provides several ways to open data:
 
 Choose **File > Open**, then select a BER or DER binary file. PEM-encoded files can also be opened; BERStudio recognizes common input encodings automatically.
 
-![BERStudio with an encoded certificate opened](images/mainwindow.png)
+![BERStudio with an encoded certificate opened](https://jykim74.github.io/berstudio_man/images/mainwindow.png)
 
 ### Enter BER data directly
 
 Choose **Tool > Decode BER** and enter the data as hexadecimal or Base64 text. The example below shows the decoder dialog with hexadecimal input.
 
-![Decode BER dialog](images/decode_data_dlg.png)
+![Decode BER dialog](https://jykim74.github.io/berstudio_man/images/decode_data_dlg.png)
 
 ### Drag and drop a file
 
@@ -38,7 +38,7 @@ You can also drag a BER/DER binary file or a PEM file from your file manager and
 
 Choose **Tool > Get BER from URI** to retrieve encoded data from a network address. For HTTP, BERStudio issues a GET request and treats the response body as binary data. For LDAP, it connects to the LDAP address and retrieves data using the specified filter and data type.
 
-![Get BER from URI dialog](images/get_uri_dlg.png)
+![Get BER from URI dialog](https://jykim74.github.io/berstudio_man/images/get_uri_dlg.png)
 
 ## Reading the decoded data
 
@@ -50,7 +50,7 @@ The viewer organizes decoded data into three main areas:
 
 BERStudio detects common input forms such as binary BER/DER, PEM, and Base64. The right-hand pane also provides tabs for viewing data as **Hex**, **XML**, **Text**, and **JSON**.
 
-![Decoded BER data shown in BERStudio's tree, hex, and detail panes](images/mainwindow.png)
+![Decoded BER data shown in BERStudio's tree, hex, and detail panes](https://jykim74.github.io/berstudio_man/images/mainwindow.png)
 
 ## Summary
 

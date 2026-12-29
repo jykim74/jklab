@@ -7,7 +7,7 @@ description: "Install and launch BERStudio on Linux from the ZIP archive using t
 
 The Linux download is a ZIP archive. The screenshot below shows the terminal commands used to extract the archive and start BERStudio.
 
-![Linux terminal showing the BERStudio ZIP archive being extracted and BERStudio.sh launched](more_images/install_linux.png)
+![Linux terminal showing the BERStudio ZIP archive being extracted and BERStudio.sh launched](https://jykim74.github.io/berstudio_man/more_images/install_linux.png)
 
 ## Install and launch
 

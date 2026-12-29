@@ -9,7 +9,7 @@ This page summarizes the feature differences between the unlicensed and licensed
 
 ## Feature comparison
 
-| Area | Without a license | With a license |
+| Area | Lite version | Pro version |
 | --- | --- | --- |
 | BER files | Open and inspect BER data in the main tree, subject to the 10,000-byte unlicensed limit. | Open larger BER files. |
 | BER operations | Decode BER. | Create, check, compare, and edit BER data; insert, delete, and change nodes. |
@@ -22,7 +22,7 @@ This page summarizes the feature differences between the unlicensed and licensed
 
 ## License and access comparison
 
-| Item | Without a license | With a license |
+| Item | Lite version | Pro version |
 | --- | --- | --- |
 | Application status | Identified as unlicensed in the window title and About dialog. | Identified as a licensed version in the license information. |
 | License management | Can open License Information and request a license. | Can review, import, update, or renew a license. |

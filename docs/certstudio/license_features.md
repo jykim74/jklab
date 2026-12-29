@@ -9,7 +9,7 @@ CertStudio can run with a valid license or as an unlicensed version. This page s
 
 ## Feature comparison
 
-| Feature | Valid license | Unlicensed version |
+| Feature | Pro version | Lite version |
 | --- | --- | --- |
 | Key algorithms | RSA and the other algorithms enabled by the build, including ECDSA, DSA, EdDSA, SM2, ML-DSA, and SLH-DSA where supported | RSA only for key generation, CSR creation, and applicable key/certificate import or export operations |
 | Key pairs, CSRs, certificates, and CRLs | Normal creation workflows, subject to edition and build | Creation is subject to unlicensed-version count limits. The application reports the applicable limit when it is reached; limits may vary by artifact type or build |

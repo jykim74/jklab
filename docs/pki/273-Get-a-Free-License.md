@@ -1,11 +1,11 @@
 ---
 title: "Get a Free License for JKLab Tools"
-description: "Learn how to request and apply a free 60-day license for BerEditor, CertMan, and CryptokiMan."
+description: "Learn how to request and apply a free 60-day license for BERStudio, CertStudio, and CryptokiStudio."
 ---
 
 # Get a Free License
 
-BerEditor, CertMan, and CryptokiMan support online issuance of a free, 60-day license. This feature is available in **version 1.8.0 and later**.
+BERStudio, CertStudio, and CryptokiStudio support online issuance of a free, 60-day license.
 
 You can request another license after the current one expires, including if you have received a license before. The applications are developed as a side project and are not code-signed, because code-signing certificates involve additional costs. As a result, your operating system may show an unknown-developer or security warning. The author states that the applications are not malware; download them only from the official source and make your own security assessment.
 

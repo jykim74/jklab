@@ -28,9 +28,9 @@ If you have any questions regarding my areas of expertise or require assistance,
 
 - You can download the programs in below icon.
 
-<a href="/jklab/berstudio/" target="_blank"><img src="https://img.shields.io/badge/BERStudio-006600?style=for-the-badge&logo=Qt&logoColor=white"></a>
-<a href="/jklab/certstudio/" target="_blank"><img src="https://img.shields.io/badge/CertStudio-0094F5?style=for-the-badge&logo=Qt&logoColor=white"></a>
-<a href="/jklab/cryptokistudio/" target="_blank"><img src="https://img.shields.io/badge/CryptokiStudio-512BD4?style=for-the-badge&logo=Qt&logoColor=white"></a>
+<a href="/jklab/berstudio/" target="_blank"><img src="https://img.shields.io/badge/BERStudio-46C34C?style=for-the-badge&logo=Qt&logoColor=white"></a>
+<a href="/jklab/certstudio/" target="_blank"><img src="https://img.shields.io/badge/CertStudio-FFF400?style=for-the-badge&logo=Qt&logoColor=white"></a>
+<a href="/jklab/cryptokistudio/" target="_blank"><img src="https://img.shields.io/badge/CryptokiStudio-61B3E7?style=for-the-badge&logo=Qt&logoColor=white"></a>
 
 # Contact
 

@@ -9,7 +9,7 @@ The Linux download is a ZIP archive. The screenshot below shows the terminal com
 
 ## Install and launch
 
-1. Download the Linux ZIP package, `BERStudioV296.zip`, and open a terminal in the directory where it was saved.
+1. Download the Linux ZIP package, `BERStudioV100.zip`, and open a terminal in the directory where it was saved.
 2. Extract the archive:
 
    ```sh

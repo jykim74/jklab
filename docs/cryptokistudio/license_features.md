@@ -1,38 +1,40 @@
 ---
-title: "License Features and Availability"
-description: "Compare CryptokiStudio features available with and without a valid license, including PKCS #11 sessions, object management, and cryptographic operations."
+title: "CryptokiStudio Lite and Pro"
+description: "Compare CryptokiStudio Lite and Pro features, including PKCS #11 sessions, object management, and cryptographic operations."
 ---
 
-# CryptokiStudio Features by License Status
+# CryptokiStudio Lite and Pro
 
-CryptokiStudio checks for a valid license at startup. The comparison below describes the application controls in the current source. Actual operations also depend on the loaded PKCS #11 module, token capabilities, and token permissions.
+CryptokiStudio is available in two editions. **Lite** is the edition available without a license. **Pro** enables additional features when a valid license is applied.
+
+Lite supports loading a PKCS #11 module, inspecting token and object information, and managing sessions. Pro adds object management and cryptographic operations. Availability also depends on the loaded module, token capabilities, and token permissions.
 
 ## Feature comparison
 
-| Feature | Pro version | Lite version |
-|---|---|---|
-| Load a PKCS #11 module; view slots, tokens, sessions, and object information | Available | Available |
-| Open and close sessions; log in and log out | Available | Available |
-| Initialize or finalize the PKCS #11 module | Available | Available |
-| Initialize a token; initialize or change its PIN | Available | Unavailable |
-| Generate random data and run digest operations | Available | Unavailable |
-| Sign, verify, encrypt, and decrypt | Available | Unavailable |
-| Create key objects, edit attributes, delete or copy objects | Available | Unavailable |
-| Import certificates, PFX files, and private keys | Available | Unavailable |
-| Export keys or certificates; view key material | Available | Unavailable |
-| Wrap, unwrap, or derive keys | Available | Unavailable |
-| Create a certificate signing request (CSR) | Available | Unavailable |
-| HSM management and CAVP tools | Available | Unavailable |
-| View application logs | Available | Unavailable |
+| Feature | Lite | Pro |
+| --- | --- | --- |
+| Module and information views | Load a PKCS #11 module and view slots, tokens, sessions, and object information. | Available. |
+| Sessions and login | Open and close sessions, log in, and log out. | Available. |
+| Module initialization | Initialize or finalize the PKCS #11 module. | Available. |
+| Token and PIN management | Unavailable. | Initialize a token, initialize its PIN, or change its PIN. |
+| Random data and digests | Unavailable. | Generate random data and run digest operations. |
+| Cryptographic operations | Unavailable. | Sign, verify, encrypt, and decrypt. |
+| Object management | Unavailable. | Create key objects, edit attributes, and delete or copy objects. |
+| Import | Unavailable. | Import certificates, PFX files, and private keys. |
+| Export and key viewing | Unavailable. | Export keys or certificates and view key material. |
+| Key operations | Unavailable. | Wrap, unwrap, or derive keys. |
+| CSR creation | Unavailable. | Create a certificate signing request (CSR). |
+| HSM management and CAVP tools | Unavailable. | Available. |
+| Application logs | Unavailable. | View application logs. |
 
-Without a valid license, CryptokiStudio remains useful for loading a module, inspecting available token and object information, and managing sessions. License-restricted controls are disabled in the interface. Some operation dialogs also restrict input modes or algorithms; the exact behavior depends on the operation.
+## License management
 
-## Getting a license
+Open the license information dialog to request or import a license. The project guide also provides a [free trial license request](https://jykim74.mycafe24.com/user_reg.php).
 
-The application includes a license information dialog for requesting or importing a license. The project guide also provides a [free trial license request](https://jykim7.mycafe24.com/user_reg.php). Restart CryptokiStudio after changing the license to apply it.
+Restart CryptokiStudio after changing the license to apply it.
 
 ## Notes
 
-- An expired, invalid, or mismatched license is treated as unlicensed.
-- A license enables application features; it does not add capabilities that the PKCS #11 module or token does not support.
-- “Available” means the application permits the action. The token may still reject it because of its mechanism support, object attributes, login state, or policy.
+- An expired, invalid, or mismatched license leaves the application in Lite mode.
+- Pro enables application features. The PKCS #11 module and token must also support the requested operation.
+- Available controls and input options can vary by operation. A token may reject an operation based on mechanism support, object attributes, login state, or policy.

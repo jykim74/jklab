@@ -45,10 +45,9 @@ nav:
    - Release: berstudio/release.md
    - Getting Started: berstudio/get_start.md
    - Mode Features: berstudio/license_features.md
-   - Install:
-     - Windows: berstudio/install_windows.md
-     - MacOS: berstudio/install_macos.md
-     - Linux: berstudio/install_linux.md
+   - Install Windows: berstudio/install_windows.md
+   - Install MacOS: berstudio/install_macos.md
+   - Install Linux: berstudio/install_linux.md
    - Q&A: https://github.com/jykim74/BERStudio/discussions 
 
  - CertStudio:
@@ -57,10 +56,9 @@ nav:
    - Release: certstudio/release.md
    - Getting Started: certstudio/get_start.md
    - Mode Features: certstudio/license_features.md
-   - Install:
-     - Windows: certstudio/install_windows.md
-     - MacOS: certstudio/install_macos.md
-     - Linux: certstudio/install_linux.md
+   - Install Windows: certstudio/install_windows.md
+   - Install MacOS: certstudio/install_macos.md
+   - Install Linux: certstudio/install_linux.md
    - Q&A: https://github.com/jykim74/CertStudio/discussions 
 
  - CryptokiStudio:
@@ -69,10 +67,9 @@ nav:
    - Release: cryptokistudio/release.md
    - Getting Started: cryptokistudio/get_start.md
    - Mode Features: cryptokistudio/license_features.md
-   - Install:
-     - Windows: cryptokistudio/install_windows.md
-     - MacOS: cryptokistudio/install_macos.md
-     - Linux: cryptokistudio/install_linux.md
+   - Install Windows: cryptokistudio/install_windows.md
+   - Install MacOS: cryptokistudio/install_macos.md
+   - Install Linux: cryptokistudio/install_linux.md
    - Q&A: https://github.com/jykim74/CryptokiStudio/discussions
 
  - Pro License:

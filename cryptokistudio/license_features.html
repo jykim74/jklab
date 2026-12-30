@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Compare CryptokiStudio features available with and without a valid license, including PKCS #11 sessions, object management, and cryptographic operations.">
+        <meta name="description" content="Compare CryptokiStudio Lite and Pro features, including PKCS #11 sessions, object management, and cryptographic operations.">
       
       
         <meta name="author" content="JayKim">
@@ -29,7 +29,7 @@
     
     
       
-        <title>License Features and Availability - JKLab</title>
+        <title>CryptokiStudio Lite and Pro - JKLab</title>
       
     
     
@@ -101,7 +101,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#cryptokistudio-features-by-license-status" class="md-skip">
+        <a href="#cryptokistudio-lite-and-pro" class="md-skip">
           Skip to content
         </a>
       
@@ -134,7 +134,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              License Features and Availability
+              CryptokiStudio Lite and Pro
             
           </span>
         </div>
@@ -1623,10 +1623,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#getting-a-license" class="md-nav__link">
+  <a href="#license-management" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Getting a license
+        License management
       
     </span>
   </a>
@@ -1981,10 +1981,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#getting-a-license" class="md-nav__link">
+  <a href="#license-management" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Getting a license
+        License management
       
     </span>
   </a>
@@ -2022,93 +2022,94 @@
   
 
 
-<h1 id="cryptokistudio-features-by-license-status">CryptokiStudio Features by License Status</h1>
-<p>CryptokiStudio checks for a valid license at startup. The comparison below describes the application controls in the current source. Actual operations also depend on the loaded PKCS #11 module, token capabilities, and token permissions.</p>
+<h1 id="cryptokistudio-lite-and-pro">CryptokiStudio Lite and Pro</h1>
+<p>CryptokiStudio is available in two editions. <strong>Lite</strong> is the edition available without a license. <strong>Pro</strong> enables additional features when a valid license is applied.</p>
+<p>Lite supports loading a PKCS #11 module, inspecting token and object information, and managing sessions. Pro adds object management and cryptographic operations. Availability also depends on the loaded module, token capabilities, and token permissions.</p>
 <h2 id="feature-comparison">Feature comparison</h2>
 <table>
 <thead>
 <tr>
 <th>Feature</th>
-<th>Pro version</th>
-<th>Lite version</th>
+<th>Lite</th>
+<th>Pro</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Load a PKCS #11 module; view slots, tokens, sessions, and object information</td>
-<td>Available</td>
-<td>Available</td>
+<td>Module and information views</td>
+<td>Load a PKCS #11 module and view slots, tokens, sessions, and object information.</td>
+<td>Available.</td>
 </tr>
 <tr>
-<td>Open and close sessions; log in and log out</td>
-<td>Available</td>
-<td>Available</td>
+<td>Sessions and login</td>
+<td>Open and close sessions, log in, and log out.</td>
+<td>Available.</td>
 </tr>
 <tr>
-<td>Initialize or finalize the PKCS #11 module</td>
-<td>Available</td>
-<td>Available</td>
+<td>Module initialization</td>
+<td>Initialize or finalize the PKCS #11 module.</td>
+<td>Available.</td>
 </tr>
 <tr>
-<td>Initialize a token; initialize or change its PIN</td>
-<td>Available</td>
-<td>Unavailable</td>
+<td>Token and PIN management</td>
+<td>Unavailable.</td>
+<td>Initialize a token, initialize its PIN, or change its PIN.</td>
 </tr>
 <tr>
-<td>Generate random data and run digest operations</td>
-<td>Available</td>
-<td>Unavailable</td>
+<td>Random data and digests</td>
+<td>Unavailable.</td>
+<td>Generate random data and run digest operations.</td>
 </tr>
 <tr>
-<td>Sign, verify, encrypt, and decrypt</td>
-<td>Available</td>
-<td>Unavailable</td>
+<td>Cryptographic operations</td>
+<td>Unavailable.</td>
+<td>Sign, verify, encrypt, and decrypt.</td>
 </tr>
 <tr>
-<td>Create key objects, edit attributes, delete or copy objects</td>
-<td>Available</td>
-<td>Unavailable</td>
+<td>Object management</td>
+<td>Unavailable.</td>
+<td>Create key objects, edit attributes, and delete or copy objects.</td>
 </tr>
 <tr>
-<td>Import certificates, PFX files, and private keys</td>
-<td>Available</td>
-<td>Unavailable</td>
+<td>Import</td>
+<td>Unavailable.</td>
+<td>Import certificates, PFX files, and private keys.</td>
 </tr>
 <tr>
-<td>Export keys or certificates; view key material</td>
-<td>Available</td>
-<td>Unavailable</td>
+<td>Export and key viewing</td>
+<td>Unavailable.</td>
+<td>Export keys or certificates and view key material.</td>
 </tr>
 <tr>
-<td>Wrap, unwrap, or derive keys</td>
-<td>Available</td>
-<td>Unavailable</td>
+<td>Key operations</td>
+<td>Unavailable.</td>
+<td>Wrap, unwrap, or derive keys.</td>
 </tr>
 <tr>
-<td>Create a certificate signing request (CSR)</td>
-<td>Available</td>
-<td>Unavailable</td>
+<td>CSR creation</td>
+<td>Unavailable.</td>
+<td>Create a certificate signing request (CSR).</td>
 </tr>
 <tr>
 <td>HSM management and CAVP tools</td>
-<td>Available</td>
-<td>Unavailable</td>
+<td>Unavailable.</td>
+<td>Available.</td>
 </tr>
 <tr>
-<td>View application logs</td>
-<td>Available</td>
-<td>Unavailable</td>
+<td>Application logs</td>
+<td>Unavailable.</td>
+<td>View application logs.</td>
 </tr>
 </tbody>
 </table>
-<p>Without a valid license, CryptokiStudio remains useful for loading a module, inspecting available token and object information, and managing sessions. License-restricted controls are disabled in the interface. Some operation dialogs also restrict input modes or algorithms; the exact behavior depends on the operation.</p>
-<h2 id="getting-a-license">Getting a license</h2>
-<p>The application includes a license information dialog for requesting or importing a license. The project guide also provides a <a href="https://jykim7.mycafe24.com/user_reg.php">free trial license request</a>. Restart CryptokiStudio after changing the license to apply it.</p>
+<h2 id="license-management">License management</h2>
+<p>Open the license information dialog to request or import a license. The project guide also provides a <a href="https://jykim7.mycafe24.com/user_reg.php">free trial license request</a>.</p>
+<p>Restart CryptokiStudio after changing the license to apply it.</p>
 <h2 id="notes">Notes</h2>
 <ul>
-<li>An expired, invalid, or mismatched license is treated as unlicensed.</li>
-<li>A license enables application features; it does not add capabilities that the PKCS #11 module or token does not support.</li>
-<li>“Available” means the application permits the action. The token may still reject it because of its mechanism support, object attributes, login state, or policy.</li>
+<li>An expired, invalid, or mismatched license leaves the application in Lite mode.</li>
+<li>Pro enables application features. The PKCS #11 module and token must also support the requested operation.</li>
+<li>Available controls and input options can vary by operation. A token may reject an operation based on mechanism support, object attributes, login state, or policy.</li>
 </ul>
 
 

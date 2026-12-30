@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Compare licensed and unlicensed BERStudio features, including BER editing, cryptographic tools, and KMIP TTLV functionality.">
+        <meta name="description" content="Compare BERStudio Lite and Pro features, including BER editing, converters, cryptographic tools, and KMIP TTLV functionality.">
       
       
         <meta name="author" content="JayKim">
@@ -29,7 +29,7 @@
     
     
       
-        <title>BERStudio Features by License Status - JKLab</title>
+        <title>BERStudio Lite and Pro - JKLab</title>
       
     
     
@@ -101,7 +101,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#berstudio-features-by-license-status" class="md-skip">
+        <a href="#berstudio-lite-and-pro" class="md-skip">
           Skip to content
         </a>
       
@@ -134,7 +134,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              BERStudio Features by License Status
+              BERStudio Lite and Pro
             
           </span>
         </div>
@@ -1001,21 +1001,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#license-and-access-comparison" class="md-nav__link">
+  <a href="#license-management" class="md-nav__link">
     <span class="md-ellipsis">
       
-        License and access comparison
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#license-status-and-activation" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        License status and activation
+        License management
       
     </span>
   </a>
@@ -1992,21 +1981,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#license-and-access-comparison" class="md-nav__link">
+  <a href="#license-management" class="md-nav__link">
     <span class="md-ellipsis">
       
-        License and access comparison
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#license-status-and-activation" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        License status and activation
+        License management
       
     </span>
   </a>
@@ -2044,104 +2022,74 @@
   
 
 
-<h1 id="berstudio-features-by-license-status">BERStudio Features by License Status</h1>
-<p>This page summarizes the feature differences between the unlicensed and licensed versions of BERStudio. It reflects the application menus and license checks in the source code; available actions can also vary by build and platform.</p>
+<h1 id="berstudio-lite-and-pro">BERStudio Lite and Pro</h1>
+<p>BERStudio is available in two editions. <strong>Lite</strong> is the edition available without a license. <strong>Pro</strong> enables additional features when a license is applied.</p>
+<p>Lite covers basic BER inspection and conversion. Pro includes the Lite features and adds editing, extended views, and specialized tools. Feature availability may vary by build and platform.</p>
 <h2 id="feature-comparison">Feature comparison</h2>
 <table>
 <thead>
 <tr>
-<th>Area</th>
-<th>Lite version</th>
-<th>Pro version</th>
+<th>Feature</th>
+<th>Lite</th>
+<th>Pro</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>BER files</td>
-<td>Open and inspect BER data in the main tree, subject to the 10,000-byte unlicensed limit.</td>
+<td>Open and inspect BER data in the main tree, up to 10,000 bytes.</td>
 <td>Open larger BER files.</td>
 </tr>
 <tr>
 <td>BER operations</td>
-<td>Decode BER.</td>
-<td>Create, check, compare, and edit BER data; insert, delete, and change nodes.</td>
+<td>Decode BER data.</td>
+<td>Create, check, compare, and edit BER data, including inserting, deleting, and changing nodes.</td>
 </tr>
 <tr>
 <td>Search and views</td>
-<td>Binary view and BER information pane; Find and Text View are disabled.</td>
-<td>Find BER values; use XML, Text, JSON, and Log views.</td>
+<td>Use Binary View and the BER information pane. Find and Text View are unavailable.</td>
+<td>Find BER values and use XML, Text, JSON, and Log views.</td>
 </tr>
 <tr>
-<td>General converters</td>
-<td>Data converter and numeric converter.</td>
-<td>Data converter and numeric converter remain available.</td>
+<td>Converters</td>
+<td>Use the data converter and numeric converter.</td>
+<td>Use the same converters.</td>
 </tr>
 <tr>
 <td>Certificate and CSR details</td>
-<td>Open certificate and CSR information dialogs and inspect basic fields.</td>
-<td>Additional validation and management controls.</td>
+<td>Open information dialogs and inspect basic fields.</td>
+<td>Access additional validation and management controls.</td>
 </tr>
 <tr>
 <td>Cryptography and keys</td>
-<td>Cryptographic menu operations and key management are disabled.</td>
-<td>Key management and key-pair management; hashing, MAC, encryption/decryption, signing/verification, public-key operations, key agreement, PKCS#7/CMS, secret sharing, OTP, big-number calculator, and private-key generation.</td>
+<td>Unavailable.</td>
+<td>Access key and key-pair management, hashing, MAC, encryption and decryption, signing and verification, public-key operations, key agreement, PKCS#7/CMS, secret sharing, OTP, the big-number calculator, and private-key generation.</td>
 </tr>
 <tr>
 <td>Certificate and service tools</td>
-<td>Licensed service actions are disabled.</td>
-<td>SSL Check, X.509 Compare, document signing, CAVP, and certificate/key management tools.</td>
+<td>Unavailable.</td>
+<td>Access SSL Check, X.509 Compare, document signing, CAVP, and certificate and key management tools.</td>
 </tr>
 <tr>
 <td>Protocol clients</td>
-<td>OCSP, TSP, CMP, SCEP, ACME, EST, and KMIP TTLV actions are disabled.</td>
-<td>OCSP, TSP, CMP, SCEP, ACME, and EST clients; KMIP TTLV decode, create, encode, and client tools.</td>
+<td>Unavailable.</td>
+<td>Access OCSP, TSP, CMP, SCEP, ACME, and EST clients, plus KMIP TTLV decoding, creation, encoding, and client tools.</td>
+</tr>
+<tr>
+<td>Advanced settings</td>
+<td>Some settings are unavailable.</td>
+<td>Access license-enabled settings for hash defaults, file-read size, certificate paths, key-pair support, and related certificate options.</td>
 </tr>
 </tbody>
 </table>
-<h2 id="license-and-access-comparison">License and access comparison</h2>
-<table>
-<thead>
-<tr>
-<th>Item</th>
-<th>Lite version</th>
-<th>Pro version</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Application status</td>
-<td>Identified as unlicensed in the window title and About dialog.</td>
-<td>Identified as a licensed version in the license information.</td>
-</tr>
-<tr>
-<td>License management</td>
-<td>Can open License Information and request a license.</td>
-<td>Can review, import, update, or renew a license.</td>
-</tr>
-<tr>
-<td>Free license</td>
-<td>The application includes a free-license request flow; eligibility and request details are provided in the app.</td>
-<td>Available according to the terms shown in the app.</td>
-</tr>
-<tr>
-<td>Applying a change</td>
-<td>A newly issued or imported license may require a restart.</td>
-<td>Restart BERStudio when prompted to apply a changed license.</td>
-</tr>
-<tr>
-<td>Settings</td>
-<td>Some advanced settings are disabled.</td>
-<td>License-gated settings are enabled, including hash defaults, file-read size, certificate path, key-pair support, and related certificate options.</td>
-</tr>
-</tbody>
-</table>
-<p>Core file and navigation actions remain available in the unlicensed interface. Feature availability can also vary by build and platform.</p>
-<h2 id="license-status-and-activation">License status and activation</h2>
-<p>BERStudio labels the unlicensed application in its window title and About dialog. You can review license status and request, import, update, or renew a license from the License Information interface. The application includes a free-license request flow; check the current in-app instructions for eligibility and request details. Restart BERStudio when prompted to apply a changed license.</p>
+<h2 id="license-management">License management</h2>
+<p>Open <strong>License Information</strong> to review your license status or request a license. With a license, you can also review, import, update, or renew it.</p>
+<p>BERStudio includes a free-license request option. Check the in-app instructions for current eligibility and request details.</p>
+<p>After importing or receiving a license, restart BERStudio if prompted to apply the change.</p>
 <h2 id="notes">Notes</h2>
 <ul>
-<li>A license unlocks application features; it does not guarantee that a particular operation will succeed. Results still depend on input data, configuration, and the relevant protocol or cryptographic requirements.</li>
-<li>This document describes the license gates present in the codebase. Consult the documentation or the running version for any release-specific changes.</li>
+<li>A Pro license enables access to features. Operation results still depend on the input data, configuration, and applicable protocol or cryptographic requirements.</li>
+<li>For release-specific availability, check the running version of BERStudio.</li>
 </ul>
 
 

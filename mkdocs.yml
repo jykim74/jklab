@@ -14,6 +14,7 @@ markdown_extensions:
 theme:
   name: material
   favicon: images/jklab_favicon.png
+  logo: images/jklab.png
   custom_dir: overrides
   palette:
     primary: indigo
@@ -39,7 +40,7 @@ nav:
    - Certificate File Extensions Explained: pki/certificate-file-extensions-pem-der-crt-cer-csr-pfx-p12.md
    - Tools: tools.md
  - BERStudio:
-   - Download: berstudio/download.md
+   - About : berstudio/index.md
    - Manual: https://jykim74.github.io/berstudio_man
    - Release: berstudio/release.md
    - Getting Started: berstudio/get_start.md
@@ -51,7 +52,7 @@ nav:
    - Q&A: https://github.com/jykim74/BERStudio/discussions 
 
  - CertStudio:
-   - Download: certstudio/download.md
+   - About: certstudio/index.md
    - Manual: https://jykim74.github.io/certstudio_man
    - Release: certstudio/release.md
    - Getting Started: certstudio/get_start.md
@@ -63,7 +64,7 @@ nav:
    - Q&A: https://github.com/jykim74/CertStudio/discussions 
 
  - CryptokiStudio:
-   - Download: cryptokistudio/download.md
+   - About: cryptokistudio/index.md
    - Manual: https://jykim74.github.io/cryptokistudio_man
    - Release: cryptokistudio/release.md
    - Getting Started: cryptokistudio/get_start.md
@@ -74,7 +75,7 @@ nav:
      - Linux: cryptokistudio/install_linux.md
    - Q&A: https://github.com/jykim74/CryptokiStudio/discussions
 
- - License:
+ - Pro License:
    - Applying the license: pki/273-Get-a-Free-License.md
    - Get a free license: https://jykim74.mycafe24.com/user_reg.php?lang=en
  - Blog: blog/index.md

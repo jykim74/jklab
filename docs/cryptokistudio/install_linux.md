@@ -7,17 +7,15 @@ description: "Install CryptokiStudio on Linux from the ZIP package, extract the 
 
 These steps follow the Linux installation screenshot and use the CryptokiStudio 2.3.2 ZIP package.
 
-![Linux installation terminal](https://jykim74.github.io/cryptokistudio_man/more_images/install_linux.png)
-
 *Extract the archive and start CryptokiStudio from a terminal.*
 
 ## Download and extract
 
-Download the [CryptokiStudio 2.3.2 Linux package](https://jykim74.github.io/zip/CryptokiStudioV232.zip) and open a terminal in the directory containing the downloaded ZIP file. Then run:
+Download CryptokiStudio.zip and open a terminal in the directory containing the downloaded ZIP file. Then run:
 
 ```bash
-unzip -q CryptokiStudioV232.zip
-cd CryptokiStudioV232
+unzip -q CryptokiStudioV100.zip
+cd CryptokiStudioV100
 ```
 
 Check that the extracted directory contains `CryptokiStudio.sh`:

@@ -14,7 +14,7 @@ markdown_extensions:
 theme:
   name: material
   favicon: images/jklab_favicon.png
-  logo: images/jklab.png
+  logo: images/jklab_favicon.png
   custom_dir: overrides
   palette:
     primary: indigo

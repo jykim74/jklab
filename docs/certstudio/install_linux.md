@@ -7,23 +7,19 @@ description: "Install and launch CertStudio on Linux using the ZIP package and C
 
 This guide explains how to extract the Linux ZIP package and start CertStudio with the included `CertStudio.sh` script.
 
-> **Version note:** The filename `CertStudioV234.zip` and screenshots below are from CertStudio 2.3.4. Package filenames, folder contents, startup steps, and screens may differ between releases. Check the [download and update history](https://jykim74.github.io/software/2024/03/08/CertStudioUpdate.html) for the version you are using.
+> **Version note:** The filename `CertStudioV100.zip` and screenshots below are from CertStudio 2.3.4. Package filenames, folder contents, startup steps, and screens may differ between releases. Check the [download and update history](https://jykim74.github.io/software/2024/03/08/CertStudioUpdate.html) for the version you are using.
 
 ## 1. Download the ZIP package
 
-[Download CertStudio for Linux 64-bit](https://jykim74.github.io/zip/CertStudioV234.zip)
-
 Open a terminal in the directory where the package was downloaded. The commands below assume the ZIP file is in the current directory.
-
-![Checking and extracting the Linux installation package](https://jykim74.github.io/certstudio_man/more_images/install_linux.png)
 
 ## 2. Extract the package
 
 Run the following commands to extract the ZIP file and enter the extracted directory:
 
 ```bash
-unzip -q CertStudioV234.zip
-cd CertStudioV234
+unzip -q CertStudioV100.zip
+cd CertStudioV100
 ```
 
 The extracted folder contains items such as `bin`, `lib`, `plugins`, `translations`, and `thirdparty_license`, as well as the `CertStudio.sh` startup script. Use `ls` to confirm that the files were extracted.
@@ -51,6 +47,4 @@ When CertStudio opens, select **File > New** to create a database or **File > Op
 
 ## References
 
-- [CertStudio Linux 64-bit package](https://jykim74.github.io/zip/CertStudioV234.zip)
-- [CertStudio downloads and update history](https://jykim74.github.io/software/2024/03/08/CertStudioUpdate.html)
 - [CertStudio Basic Usage Guide](get_start.md)

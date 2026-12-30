@@ -2254,16 +2254,14 @@
 <h1 id="certstudio-linux-installation-and-startup-guide">CertStudio Linux Installation and Startup Guide</h1>
 <p>This guide explains how to extract the Linux ZIP package and start CertStudio with the included <code>CertStudio.sh</code> script.</p>
 <blockquote>
-<p><strong>Version note:</strong> The filename <code>CertStudioV234.zip</code> and screenshots below are from CertStudio 2.3.4. Package filenames, folder contents, startup steps, and screens may differ between releases. Check the <a href="https://jykim74.github.io/software/2024/03/08/CertStudioUpdate.html">download and update history</a> for the version you are using.</p>
+<p><strong>Version note:</strong> The filename <code>CertStudioV100.zip</code> and screenshots below are from CertStudio 2.3.4. Package filenames, folder contents, startup steps, and screens may differ between releases. Check the <a href="https://jykim74.github.io/software/2024/03/08/CertStudioUpdate.html">download and update history</a> for the version you are using.</p>
 </blockquote>
 <h2 id="1-download-the-zip-package">1. Download the ZIP package</h2>
-<p><a href="https://jykim74.github.io/zip/CertStudioV234.zip">Download CertStudio for Linux 64-bit</a></p>
 <p>Open a terminal in the directory where the package was downloaded. The commands below assume the ZIP file is in the current directory.</p>
-<p><img alt="Checking and extracting the Linux installation package" src="https://jykim74.github.io/certstudio_man/more_images/install_linux.png" /></p>
 <h2 id="2-extract-the-package">2. Extract the package</h2>
 <p>Run the following commands to extract the ZIP file and enter the extracted directory:</p>
-<pre><code class="language-bash">unzip -q CertStudioV234.zip
-cd CertStudioV234
+<pre><code class="language-bash">unzip -q CertStudioV100.zip
+cd CertStudioV100
 </code></pre>
 <p>The extracted folder contains items such as <code>bin</code>, <code>lib</code>, <code>plugins</code>, <code>translations</code>, and <code>thirdparty_license</code>, as well as the <code>CertStudio.sh</code> startup script. Use <code>ls</code> to confirm that the files were extracted.</p>
 <h2 id="3-start-certstudio">3. Start CertStudio</h2>
@@ -2279,8 +2277,6 @@ Subject (cn): Sectigo Public Server Authentication Root R46
 <p>When CertStudio opens, select <strong>File &gt; New</strong> to create a database or <strong>File &gt; Open</strong> to open an existing one. Choose a storage location and password, and keep the password and database backup safe. For key-pair, CSR, and certificate workflows, see the <a href="get_start.html">CertStudio Basic Usage Guide</a>.</p>
 <h2 id="references">References</h2>
 <ul>
-<li><a href="https://jykim74.github.io/zip/CertStudioV234.zip">CertStudio Linux 64-bit package</a></li>
-<li><a href="https://jykim74.github.io/software/2024/03/08/CertStudioUpdate.html">CertStudio downloads and update history</a></li>
 <li><a href="get_start.html">CertStudio Basic Usage Guide</a></li>
 </ul>
 
